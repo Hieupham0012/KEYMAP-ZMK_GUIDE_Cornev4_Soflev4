@@ -59,7 +59,7 @@
 
 ---
 ### 🔵 **Pipar flake wireless** - đường dẫn đến đúng repositories
-
+- [Chỉnh oled "claude" bằng repos này, có hỗ trợ zmk studio](https://github.com/Hieupham0012/pipar-flake)
 - [Repositories Pipar flake wireless](https://github.com/Hieupham0012/pipar)
 
 <img src="https://imgur.com/7S8EGNl.jpg" width="800"/>
